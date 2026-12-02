@@ -5,7 +5,7 @@
 
 ## 🧠 Who Am I?
 
-💻 8+ years of experience building **high-performance web applications, scalable backend systems, and AI-powered solutions**.
+💻 9+ years of experience building **high-performance web applications, scalable backend systems, and AI-powered solutions**.
 
 I specialize in designing scalable architectures, developing intelligent software, and delivering production-ready applications using modern technologies.
 
