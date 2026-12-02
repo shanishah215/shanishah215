@@ -16,6 +16,7 @@ I specialize in designing scalable architectures, developing intelligent softwar
 - ⚛️ React, Next.js, Angular
 - ☁️ AWS Cloud & DevOps
 - 🤖 AI/ML & Large Language Models (LLMs)
+- ⚙️ AI Automation & Autonomous  ( Zapier, OpenClaw, Salesforce, Make, n8n, Relevance AI, HubSpot )
 
 ### AI Development Tools
 
